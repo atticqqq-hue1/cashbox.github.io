@@ -1,7 +1,21 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-08T08:55:13.296Z",
+  "generatedAt": "2026-12-12T09:13:39.231Z",
   "items": [
+    {
+      "id": "manual/2026-12-12-570706c7",
+      "bank": "ВТБ",
+      "type": "categories_changed",
+      "title": "В ВТБ теперь доступна дополнительная категория кэшбэка на выходные",
+      "summary": "Теперь дополнительная категория кэшбэка на выходных доступна всем клиентам. Даже без подписки ВТБ Плюс.\nМожно выбрать 1 из 3 категорий, а с подпиской ВТБ Плюс — 1 из 6. Кэшбэк выходного дня суммируем с кэшбэком в категории месяца.\n\nВыбираем тут: ВТБ Онлайн ➡️ «Выгода» ➡️ «Кешбэк» ➡️ «Категории выходного дня»",
+      "date": "2026-12-12",
+      "url": "",
+      "source": "",
+      "links": [],
+      "image": "https://atticqqq-hue1.github.io/cashbox.github.io/news/images/manual-2026-12-12-570706c7.jpg",
+      "imageRatio": 1.778,
+      "imageAt": "top"
+    },
     {
       "id": "manual/2026-12-08-e67d49c2",
       "bank": "Газпромбанк",
@@ -14,7 +28,8 @@
       "links": [],
       "image": "https://atticqqq-hue1.github.io/cashbox.github.io/news/images/manual-2026-12-08-e67d49c2.jpg",
       "imageRatio": 1.333,
-      "imageAt": "top"
+      "imageAt": "top",
+      "expiresAt": null
     },
     {
       "id": "manual/2026-12-04-adf71497",
@@ -937,154 +952,6 @@
           "url": "https://t.me/faktoriumis/12076"
         }
       ]
-    },
-    {
-      "id": "blogbankir/18522",
-      "bank": "МТС",
-      "type": "program_rule",
-      "title": "Изменения по подарочным категориям карты «МТС Деньги»",
-      "summary": "С 09.09.26 лимит 500 баллов на подарочные категории считается общим на весь срок акции 3 месяца. Можно выбрать категории с кэшбэком, но общий лимит — 500 баллов.",
-      "date": "2026-09-11",
-      "expiresAt": "2026-12-11",
-      "url": "https://t.me/blogbankir/18522",
-      "source": "Дайджест",
-      "links": []
-    },
-    {
-      "id": "blogbankir/18521",
-      "bank": "Локо-Банк",
-      "type": "deposit_rate",
-      "title": "Локо-Банк меняет условия по НС",
-      "summary": "Локо-Банк изменяет базовые ставки по накопительным счетам. Промо-ставка 14.5% остаётся без изменений.",
-      "date": "2026-09-11",
-      "expiresAt": "2026-09-07",
-      "url": "https://t.me/blogbankir/18521",
-      "source": "Дайджест",
-      "links": [
-        {
-          "label": "НС «Локо-Счёт Плюс»",
-          "url": "https://www.lockobank.ru/personal/vklady-i-scheta/nakopitelnyy-schet/loko-schet-na-minimalnyy-ostatok/"
-        },
-        {
-          "label": "Условия",
-          "url": "https://www.lockobank.ru/cms/prod/Tarifnyj_plan_Loko_Schet_Plyus_na_minimalnyj_ostatok_s_13_09_2026_dlya_otkrytiya_onlajn_a16cc45346.pdf"
-        },
-        {
-          "label": "НС «Локо-Счёт Плюс»",
-          "url": "https://www.lockobank.ru/personal/vklady-i-scheta/nakopitelnyy-schet/loko-schet-na-ezhednevnyy-ostatok/"
-        },
-        {
-          "label": "Условия",
-          "url": "https://www.lockobank.ru/cms/prod/Tarifnyj_plan_Loko_Schet_Plyus_na_ezhednevnyj_ostatok_s_13_09_2026_dlya_otkrytiya_onlajn_b1dbbb6a7d.pdf"
-        },
-        {
-          "label": "Условия",
-          "url": "https://www.lockobank.ru/cms/prod/Tarifnyj_plan_Loko_Schet_na_ezhednevnyj_ostatok_s_13_09_2026_dlya_otkrytiya_onlajn_8bbddddcc6.pdf"
-        }
-      ]
-    },
-    {
-      "id": "blogbankir/18506",
-      "bank": "Сбербанк",
-      "type": "action",
-      "title": "Кэшбэк 25 и 30% в Купере от Сбербанка",
-      "summary": "Активируется акция в приложении Купер с возможностью получения кэшбэка 25 и 30% (с подпиской).",
-      "date": "2026-09-10",
-      "url": "https://t.me/blogbankir/18506",
-      "source": "Дайджест",
-      "links": [
-        {
-          "label": "https://web.kuper.ru/vpodarok-ru?sid=173036",
-          "url": "https://web.kuper.ru/vpodarok-ru?sid=173036"
-        },
-        {
-          "label": "vpodarok.ru",
-          "url": "https://vpodarok.ru/activate/universalCard"
-        },
-        {
-          "label": "Дайджест",
-          "url": "https://t.me/+5hNzlYcjnVk4OTAy"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "cash_in_tablic/7321",
-      "bank": "WB Банк",
-      "type": "deposit_rate",
-      "title": "Промо-ставка в WB Банке",
-      "summary": "У вклада 'Оптимальный' в WB Банке появилась промо-ставка для новых клиентов: 15,1% годовых, 60 дней, от 50к, выплата в конце.",
-      "date": "2026-09-10",
-      "expiresAt": "2026-09-16",
-      "url": "https://t.me/cash_in_tablic/7321",
-      "source": "Кэшбэк в Табличке",
-      "links": [
-        {
-          "label": "Условия",
-          "url": "https://wb-bank.ru/documents/deposit_tariffs_fl.pdf"
-        },
-        {
-          "label": "Условия",
-          "url": "https://wb-bank.ru/documents/deposit_tariffs_fl-s-11-09-2026.pdf"
-        }
-      ]
-    },
-    {
-      "id": "gazprombank/4040",
-      "bank": "Газпромбанк",
-      "type": "categories_changed",
-      "title": "Кешбэк 10% за оплату интернета и ТВ",
-      "summary": "Получите кешбэк 10% за оплату домашнего интернета и ТВ в приложении или интернет-банке Газпромбанка. Сумма платежа от 500 рублей, начисляется до 500 баллов. Акция действует с 1 по 30 сентября 2026 года.",
-      "date": "2026-09-10",
-      "expiresAt": "2026-09-30",
-      "url": "https://t.me/gazprombank/4040",
-      "source": "Газпромбанк",
-      "links": [
-        {
-          "label": "️ Получить выгоду",
-          "url": "https://s.gpb.ru/m/eihizNFo0"
-        },
-        {
-          "label": "Газпромбанк в МАКС",
-          "url": "https://max.ru/Gazprombank"
-        }
-      ]
-    },
-    {
-      "id": "MoexFinuslugi/3053",
-      "bank": "Финуслуги",
-      "type": "deposit_rate",
-      "title": "Бонус за первый вклад",
-      "summary": "Акция «Первый вклад» продлена до конца года. При открытии вклада через Финуслуги с использованием промокода VKLAD2026 можно получить бонус от 3% до 8%, максимальная сумма вознаграждения — 3 750 руб.",
-      "date": "2026-09-09",
-      "url": "https://t.me/MoexFinuslugi/3053",
-      "source": "Финуслуги",
-      "links": [],
-      "expiresAt": null
-    },
-    {
-      "id": "mkbbank/3439",
-      "bank": "МКБ",
-      "type": "categories_changed",
-      "title": "Бархатный сезон! Кешбэк по карте МКБ",
-      "summary": "По карте МКБ доступны акции с кешбэком: 20% на онлайн-покупки через Tripster, 9% на отели через Travelata, до 6% на отели и билеты через Aviakassa. Также есть скидка 20% на международную eSIM через Every.",
-      "date": "2026-09-09",
-      "url": "https://t.me/mkbbank/3439",
-      "source": "МКБ",
-      "links": [],
-      "expiresAt": null
-    },
-    {
-      "id": "bankhlynov/1770",
-      "bank": "Банк Хлынов",
-      "type": "categories_changed",
-      "title": "Кешбэк 10% в категории «Садоводство»",
-      "summary": "Клиентам доступен кешбэк 10% в категории «Садоводство». Лимит кешбэка по акции — 500 рублей. Акция действует для владельцев карт Мир Привилегия, Виртуальная карта и Mastercard World.",
-      "date": "2026-09-09",
-      "url": "https://t.me/bankhlynov/1770",
-      "source": "Банк Хлынов",
-      "links": [],
-      "expiresAt": null
     }
   ]
 }
