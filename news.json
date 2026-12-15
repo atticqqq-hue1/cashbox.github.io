@@ -1,7 +1,18 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T09:13:39.231Z",
+  "generatedAt": "2026-12-15T17:18:48.571Z",
   "items": [
+    {
+      "id": "manual/2026-12-15-a984a39a",
+      "bank": "Т-Банк",
+      "type": "deposit_rate",
+      "title": "Т-Банк запускает вклад со ставками до 16.5%",
+      "summary": "С 15.12.26 можно открыть вклад «ПростоВклад» с выплатой процентов в конце срока (это важно: сейчас по «СмартВкладу» % выплачиваются ежемесячно).\n\nСтавки по непополняемому вкладу (пополнение здесь возможно в первые 7 дней):\n• 2–5 месяцев — 13.0%,\n• 6–11 месяцев — 13.5%,\n• 12–17 месяцев — 15.0%,\n• 18–23 месяца — 16%,\n• 24 месяца — 16.5%.",
+      "date": "2026-12-15",
+      "url": "",
+      "source": "",
+      "links": []
+    },
     {
       "id": "manual/2026-12-12-570706c7",
       "bank": "ВТБ",
@@ -14,7 +25,8 @@
       "links": [],
       "image": "https://atticqqq-hue1.github.io/cashbox.github.io/news/images/manual-2026-12-12-570706c7.jpg",
       "imageRatio": 1.778,
-      "imageAt": "top"
+      "imageAt": "top",
+      "expiresAt": null
     },
     {
       "id": "manual/2026-12-08-e67d49c2",
@@ -887,69 +899,6 @@
         {
           "label": "Условия",
           "url": "https://alfabank.servicecdn.ru/site-upload/cf/f6/2363/deposits_alfa_14092026.pdf"
-        }
-      ]
-    },
-    {
-      "id": "bankinform_ru/3368",
-      "bank": "ВТБ",
-      "type": "deposit_rate",
-      "title": "Изменения по ставкам ВТБ",
-      "summary": "По ВТБ-Вкладу ставки повышены на сроки 1 год, 1,5 года и 2 года до 13,5% (+0,5), 13,7% (+1,2) и 13,5% (+2,4) соответственно. На сроки от 3 до 6 месяцев ставки снижены на 0,1п.п - до 13,4% годовых.\nСтавки указаны для новых вкладчиков или на «новые деньги» для клиентов с пакетом услуг «Мультикарта» при условии выплаты процентов в конце срока и при оформлении онлайн.",
-      "date": "2026-09-15",
-      "expiresAt": "2026-09-16",
-      "url": "https://t.me/bankinform_ru/3368",
-      "source": "БанкИнформСервис",
-      "links": [
-        {
-          "label": "Тариф",
-          "url": "https://www.vtb.ru/media-files/vtb.ru/sitepages/tarify/chastnim-licam/t_vklady_16_09_2026.xlsx"
-        }
-      ]
-    },
-    {
-      "id": "mybspb/1552",
-      "bank": "Банк Санкт-Петербург",
-      "type": "deposit_rate",
-      "title": "Варианты для хранения денег в БСПБ",
-      "summary": "Банк Санкт-Петербург предлагает накопительный счёт до 15,5% годовых и вклад 'Управляемый online' до 11% годовых на срок 3–6 месяцев.",
-      "date": "2026-09-15",
-      "url": "https://t.me/mybspb/1552",
-      "source": "Банк Санкт-Петербург",
-      "links": [
-        {
-          "label": "«Накопительный счёт»",
-          "url": "https://www.bspb.ru/retail/deposits/savings?erid=2W5zFG9UdkV"
-        },
-        {
-          "label": "Вклад «Управляемый online»",
-          "url": "https://www.bspb.ru/retail/deposits/upravljaemyj?erid=2W5zFG9UdkV"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "cash_in_tablic/7334",
-      "bank": "АльфаБанк",
-      "type": "action",
-      "title": "Акция SOKOLOV с кэшбэком 50% от АльфаБанка",
-      "summary": "Акция с кэшбэком 50%, максимум 10 тысяч за покупки от 10 тысяч в четверг 17.09.26 с 17 до 21 МСК на сайте, в приложении и в магазинах, указанных в Правилах (МСК/МО, СПБ/ЛО).",
-      "date": "2026-09-14",
-      "expiresAt": "2026-09-17",
-      "url": "https://t.me/cash_in_tablic/7334",
-      "source": "Кэшбэк в Табличке",
-      "links": [
-        {
-          "label": "SOKOLOV",
-          "url": "http://sokolov.ru/"
-        },
-        {
-          "label": "Правилах",
-          "url": "https://alfabank.servicecdn.ru/site-upload/e1/27/1007/sokolov_schast_chasy_1709.pdf"
-        },
-        {
-          "label": "+Подарок",
-          "url": "https://t.me/faktoriumis/12076"
         }
       ]
     }
