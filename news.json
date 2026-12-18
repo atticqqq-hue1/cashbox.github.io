@@ -1,7 +1,23 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T17:18:48.571Z",
+  "generatedAt": "2026-12-18T10:28:21.061Z",
   "items": [
+    {
+      "id": "manual/2026-12-18-d5a4ce26",
+      "bank": "WB Банк",
+      "type": "deposit_rate",
+      "title": "ВБ Банк повышает ставку по вкладу",
+      "summary": "с 18.12.26 ставка по вкладу  «Оптимальный» на срок 1 год -  15,2% (+1,5)\nМинимальная сумма вклада - 50 тыс. рублей. Проценты выплачиваются в конце срока.",
+      "date": "2026-12-18",
+      "url": "",
+      "source": "",
+      "links": [
+        {
+          "label": "Страница вклада",
+          "url": "https://wb-bank.ru/deposits"
+        }
+      ]
+    },
     {
       "id": "manual/2026-12-15-a984a39a",
       "bank": "Т-Банк",
@@ -11,7 +27,8 @@
       "date": "2026-12-15",
       "url": "",
       "source": "",
-      "links": []
+      "links": [],
+      "expiresAt": null
     },
     {
       "id": "manual/2026-12-12-570706c7",
@@ -741,166 +758,6 @@
         }
       ],
       "expiresAt": null
-    },
-    {
-      "id": "tkbgroup/627",
-      "bank": "ТКБ Банк",
-      "type": "deposit_rate",
-      "title": "Повышение ставок по вкладам в ТКБ",
-      "summary": "ТКБ Банк повысил ставки по вкладам. Вклад 'Новый старт' предлагает доходность до 14% годовых при размещении от 1,5 млн рублей на 4 месяца. Вклад 'Новые деньги' - до 13,75% годовых при такой же сумме и условиях. Вклад 'Новый Хит' - до 13,7% годовых при тех же условиях.",
-      "date": "2026-09-18",
-      "url": "https://t.me/tkbgroup/627",
-      "source": "ТКБ Банк",
-      "links": [
-        {
-          "label": "«Новый старт»",
-          "url": "https://www.tkbbank.ru/private/savings/deposit/new-start/"
-        },
-        {
-          "label": "«Новые деньги»",
-          "url": "https://www.tkbbank.ru/private/savings/deposit/new-money/?ysclid=mu70tuqoqy310707021"
-        },
-        {
-          "label": "«Новый Хит»",
-          "url": "https://www.tkbbank.ru/private/savings/deposit/new-hit/?ysclid=mu70um6jag898109802"
-        },
-        {
-          "label": "на сайте ТКБ",
-          "url": "https://www.tkbbank.ru/private/savings/deposit/"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "bankinform_ru/3369",
-      "bank": "Сбер",
-      "type": "deposit_rate",
-      "title": "Изменения ставок по вкладам в Сбербанке",
-      "summary": "Сбер повысил ставки по вкладу на сроки 6 и 7 месяцев до 13,5% годовых. Максимальная ставка 13,5% действует на сроки от 3 до 7 месяцев.",
-      "date": "2026-09-17",
-      "expiresAt": "2026-09-17",
-      "url": "https://t.me/bankinform_ru/3369",
-      "source": "БанкИнформСервис",
-      "links": [
-        {
-          "label": "Страница вклада",
-          "url": "http://www.sberbank.ru/ru/person/contributions/deposits/vklad"
-        }
-      ]
-    },
-    {
-      "id": "bankinform_ru/3370",
-      "bank": "МТС-Банк",
-      "type": "deposit_rate",
-      "title": "Изменения по ставкам МТС-Банка",
-      "summary": "МТС-Банк повышает ставку по накопительному «МТС-Счёту» до 13% и по НС «Кешбокс» до 10%.",
-      "date": "2026-09-17",
-      "expiresAt": "2026-09-22",
-      "url": "https://t.me/bankinform_ru/3370",
-      "source": "БанкИнформСервис",
-      "links": [
-        {
-          "label": "Тариф с 22.09.26",
-          "url": "https://www.mtsbank.ru/upload/static/news/tarrifs/documents/redakciya-s-22-09-2026-kataloga-uslug-i-tarifov-dlya-klientov-fl-po-brokerskim-i-depozitarnym-uslugam.pdf"
-        }
-      ]
-    },
-    {
-      "id": "ozon_bank_official/1009",
-      "bank": "Ozon Банк",
-      "type": "deposit_rate",
-      "title": "Счёт с ежедневным доходом от Ozon Банка",
-      "summary": "Ozon Банк предлагает счёт с ежедневным доходом по ставке 11,5% годовых с выплатами каждый день.",
-      "date": "2026-09-17",
-      "url": "https://t.me/ozon_bank_official/1009",
-      "source": "Ozon Банк",
-      "links": [
-        {
-          "label": "счёт с ежедневным доходом",
-          "url": "https://s.ozon.ru/bTrtzp4"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "domrf_bank/3826",
-      "bank": "Банк ДОМ.РФ",
-      "type": "deposit_rate",
-      "title": "Социальный вклад со ставкой 25% годовых",
-      "summary": "Банк ДОМ.РФ запустил социальный вклад со ставкой 25% годовых. Максимальная сумма — 50 тысяч рублей, срок — 1 год. Вклад можно оформить через Госуслуги для получателей социальной поддержки.",
-      "date": "2026-09-17",
-      "url": "https://t.me/domrf_bank/3826",
-      "source": "Банк ДОМ.РФ",
-      "links": [
-        {
-          "label": "www.gosuslugi.ru",
-          "url": "https://www.gosuslugi.ru/landing/social_bank_deposit_and_account"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "mybspb/1553",
-      "bank": "Банк Санкт-Петербург",
-      "type": "deposit_rate",
-      "title": "Вклад «Осень» от Банка Санкт-Петербург",
-      "summary": "Банк «Санкт-Петербург» представляет вклад «Осень» с максимальной ставкой до 13,5% годовых (при оформлении на 3 месяца). Сроки: 3 или 6 месяцев. Выплата процентов на выбор: ежемесячно или в конце срока. При открытии через мобильное приложение или интернет-банк ставка выше.",
-      "date": "2026-09-17",
-      "url": "https://t.me/mybspb/1553",
-      "source": "Банк Санкт-Петербург",
-      "links": [
-        {
-          "label": "вклад «Осень»",
-          "url": "https://www.bspb.ru/retail/deposits/osen?erid=2W5zFG7nDoX"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "tbank/11118",
-      "bank": "Т-Банк",
-      "type": "categories_changed",
-      "title": "Кэшбэк дня с 100% кэшбэком",
-      "summary": "С 16 по 30 сентября в приложении Т-Банка будет появляться новое предложение с кэшбэком 100% в разделе «Кэшбэк дня».",
-      "date": "2026-09-16",
-      "expiresAt": "2026-09-30",
-      "url": "https://t.me/tbank/11118",
-      "source": "Т-Банк",
-      "links": [
-        {
-          "label": "https://b.tbao.su/cashback-day-autumn26",
-          "url": "https://b.tbao.su/cashback-day-autumn26"
-        }
-      ]
-    },
-    {
-      "id": "bankhlynov/1773",
-      "bank": "Банк Хлынов",
-      "type": "categories_changed",
-      "title": "Кешбэк 5% в категории «Аптеки»",
-      "summary": "С 19 по 20 сентября действует кешбэк 5% в категории «Аптеки». Лимит кешбэка — 500 рублей. Акция доступна для владельцев карт Мир Привилегия, Виртуальная карта и Mastercard World.",
-      "date": "2026-09-16",
-      "expiresAt": "2026-09-20",
-      "url": "https://t.me/bankhlynov/1773",
-      "source": "Банк Хлынов",
-      "links": []
-    },
-    {
-      "id": "cash_in_tablic/7342",
-      "bank": "Альфа-Банк",
-      "type": "deposit_rate",
-      "title": "Альфа-Вклад Зарплатный: 20% годовых",
-      "summary": "В Альфа-Банке появился 'Альфа-Вклад Зарплатный' с доходностью 20% годовых на 62 дня. Условия: сумма вклада от 10 тыс. до 100 тыс. рублей, выплата в конце срока. Открыть вклад можно до 13.11.2026.",
-      "date": "2026-09-16",
-      "expiresAt": "2026-11-13",
-      "url": "https://t.me/cash_in_tablic/7342",
-      "source": "Кэшбэк в Табличке",
-      "links": [
-        {
-          "label": "Условия",
-          "url": "https://alfabank.servicecdn.ru/site-upload/cf/f6/2363/deposits_alfa_14092026.pdf"
-        }
-      ]
     }
   ]
 }
