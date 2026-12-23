@@ -1,7 +1,26 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T12:37:08.980Z",
+  "generatedAt": "2026-12-23T08:37:28.127Z",
   "items": [
+    {
+      "id": "manual/2026-12-23-7ed8e54b",
+      "bank": "Банк ДОМ.РФ",
+      "type": "deposit_rate",
+      "title": "В банке ДОМ.РФ доступен вклад под 17% годовых",
+      "summary": "Параметры вклада:\n❄️ Сумма: от 10 до 50 тыс. ₽\n❄️ Срок: 2 месяца (61 день)\n❄️ Без пополнения\n❄️ Без частичного снятия\n❄️ Выплата % в конце срока\nТолько для новых клиентов и тех, у кого последние 90 дней не было вкладов и накопительных счетов в ДОМ.PФ Банке.",
+      "date": "2026-12-23",
+      "url": "",
+      "source": "",
+      "links": [
+        {
+          "label": "Открыть вклад",
+          "url": "https://domrfbank.ru/deposits/welcome/?utm_source=tg&utm_medium=post&utm_campaign=soc_101_domrfbank.ru_rf_post_domrf.bank"
+        }
+      ],
+      "image": "https://atticqqq-hue1.github.io/cashbox.github.io/news/images/manual-2026-12-23-7ed8e54b.jpg",
+      "imageRatio": 1,
+      "imageAt": "top"
+    },
     {
       "id": "manual/2026-12-19-467cfb67",
       "bank": "WB Банк",
@@ -719,81 +738,6 @@
       "url": "https://t.me/rocketbank/782",
       "source": "Рокетбанк",
       "links": []
-    },
-    {
-      "id": "bankhlynov/1775",
-      "bank": "Банк Хлынов",
-      "type": "categories_changed",
-      "title": "Кешбэк выходного дня в категории «Одежда и обувь»",
-      "summary": "С 26 по 27 сентября можно получить 5% кешбэк в категории «Одежда и обувь». Лимит — 500 рублей. Акция доступна для владельцев карт Мир Привилегия, Виртуальная карта и Mastercard World.",
-      "date": "2026-09-23",
-      "expiresAt": "2026-09-27",
-      "url": "https://t.me/bankhlynov/1775",
-      "source": "Банк Хлынов",
-      "links": []
-    },
-    {
-      "id": "ren_bank/2771",
-      "bank": "Ренессанс Банк",
-      "type": "deposit_rate",
-      "title": "Накопительный счёт «РенКопилка+» с доходностью до 14,45% годовых",
-      "summary": "Ставка по счёту «РенКопилка+» составляет до 14,45% годовых. Сумма для открытия, пополнения и снятия — без ограничений.",
-      "date": "2026-09-23",
-      "url": "https://t.me/ren_bank/2771",
-      "source": "Ренессанс Банк",
-      "links": [
-        {
-          "label": "РенКопилка",
-          "url": "https://rencredit.ru/deposits/renkopilka/?wmid=ca-kam-pro-an-deposit-v1/dl?utm_source=tg&utm_campaign=ren_bank&utm_content=post&utm_term=23092026"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "sovcombankofficial/1563",
-      "bank": "Совкомбанк",
-      "type": "deposit_rate",
-      "title": "До 17% годовых по вкладу «Щедрая осень»",
-      "summary": "Совкомбанк предлагает вклад «Щедрая осень» со ставкой до 17% годовых. При оформлении подписки «Халва.Десятка» или «Оптима» ставка повышается на 5% при покупках по карте «Халва».",
-      "date": "2026-09-23",
-      "url": "https://t.me/sovcombankofficial/1563",
-      "source": "Совкомбанк",
-      "links": [
-        {
-          "label": "по ссылке",
-          "url": "https://sovcombank.ru/deposits/season"
-        },
-        {
-          "label": "Совкомбанк в Макс",
-          "url": "https://max.ru/sovcombank"
-        }
-      ],
-      "expiresAt": null
-    },
-    {
-      "id": "bankinform_ru/3375",
-      "bank": "Альфа-Банк",
-      "type": "deposit_rate",
-      "title": "Альфа-Банк запустил новый вклад «Альфавыгодный 2.0»",
-      "summary": "Альфа-Банк запустил новый вклад «Альфавыгодный 2.0» для новых и неактивных клиентов с максимальной доходностью 14,5% годовых при сумме от 500 тыс до 1 млн рублей на срок 4 месяца.",
-      "date": "2026-09-22",
-      "url": "https://t.me/bankinform_ru/3375",
-      "source": "БанкИнформСервис",
-      "links": [
-        {
-          "label": "Тариф",
-          "url": "https://alfabank.servicecdn.ru/site-upload/9f/b1/2363/deposits_alfa_22092026.pdf"
-        },
-        {
-          "label": "3-4 месяца",
-          "url": "https://bankinform.ru/news/143097"
-        },
-        {
-          "label": "5-6 месяцев",
-          "url": "https://bankinform.ru/news/143098"
-        }
-      ],
-      "expiresAt": null
     }
   ]
 }
